@@ -31,7 +31,7 @@ st.title("ISH AI")
 
 # --- Setup Google AI ---
 # REPLACE WITH YOUR REAL SECURE API KEY
-GOOGLE_API_KEY = "AIzaSyC_5WXMnwIB5NfU81LgqAyBNIWZyR75HfE" 
+GOOGLE_API_KEY = st.secrets["AIzaSyA5XXVnB8AKnR_mOO_OhMwmIZqCzIFSQNg"]
 genai.configure(api_key=GOOGLE_API_KEY)
 
 # Store the AI chat session in Streamlit's memory so it remembers the conversation
