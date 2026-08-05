@@ -5,7 +5,7 @@ A lightweight Python web application designed to integrate and interact with gen
 ---
 
 ## 🚀 Live Demo
-* **Live Application:** [View Live on Vercel](https://ish-ai-jdkx9defqtmjvmc62vnwup.streamlit.app/)
+* **Live Application:** [View Live on streamlit](https://ish-ai-jdkx9defqtmjvmc62vnwup.streamlit.app/)
 
 
 ---
